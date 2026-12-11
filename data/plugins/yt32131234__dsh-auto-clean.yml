@@ -1,6 +1,7 @@
 url: https://github.com/yt32131234/dsh-auto-clean
 name: yt32131234/dsh-auto-clean
 category: dev
+tarball: https://github.com/yt32131234/dsh-auto-clean/releases/download/v0.1.0/dsh-auto-clean-0.1.0.tgz
 description:
   en: 'Sweeps a task''s intermediate artifacts at turn end — deletes only the files written during that turn that match patterns such as __pycache__/, *.tmp and .pytest_cache/ while leaving results and sources alone, and does nothing at all until you switch it on.'
   zh: '任务结束时清扫本次任务的中间产物——只删除本轮内写入、且匹配 __pycache__/、*.tmp、.pytest_cache/ 等模式的文件，结果与源码原样保留；默认关闭，开关打开前完全不影响现有行为。'
